@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build & Installer Outputs (attach .exe to GitHub Releases instead of git)
+dist/
+release/
+src-tauri/target/
+
+# Logs & Cache
+npm-debug.log*
+*.log
+*.tsbuildinfo
+.vite/
+
+# Environment & Local OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db
